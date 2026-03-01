@@ -1,0 +1,104 @@
+/* UserNavbar.css */
+.user-navbar {
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 0.8rem 1rem;
+    transition: all 0.3s ease;
+}
+
+.user-navbar .navbar-brand {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: #333;
+    display: flex;
+    align-items: center;
+}
+
+.user-navbar .navbar-brand img {
+    height: 45px;
+    width: auto;
+    border-radius: 8px;
+}
+
+.user-navbar .nav-link {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    color: #555 !important;
+    font-size: 1rem;
+    margin: 0 0.5rem;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.user-navbar .nav-link:hover,
+.user-navbar .nav-link:focus,
+.user-navbar .nav-link.active {
+    color: #6366f1 !important;
+    /* Primary color */
+}
+
+.user-navbar .nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 50%;
+    background-color: #6366f1;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.user-navbar .nav-link:hover::after {
+    width: 100%;
+}
+
+/* User Profile Dropdown */
+.user-navbar .dropdown-toggle {
+    text-decoration: none;
+}
+
+.user-navbar .dropdown-toggle::after {
+    display: none;
+    /* Hide default dropdown arrow */
+}
+
+.user-navbar .dropdown-menu {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    padding: 0.5rem;
+    min-width: 200px;
+}
+
+.user-navbar .dropdown-item {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.95rem;
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+    color: #444;
+}
+
+.user-navbar .dropdown-item:hover {
+    background-color: #f3f4f6;
+    color: #6366f1;
+}
+
+.user-navbar .dropdown-item-text {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    color: #333;
+    padding: 0.5rem 1rem;
+}
+
+/* Responsive Toggler */
+.user-navbar .navbar-toggler {
+    border: none;
+    padding: 0;
+}
+
+.user-navbar .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%2899, 102, 241, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}

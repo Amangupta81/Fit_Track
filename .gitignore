@@ -1,0 +1,17 @@
+# Dependencies
+backend/node_modules/
+frontend/node_modules/
+
+# Lock files
+backend/package-lock.json
+frontend/package-lock.json
+
+# Environment files
+.env*
+
+# Build directories (optional - if you want to rebuild on deployment)
+frontend/build/
+
+# OS files
+.DS_Store
+Thumbs.db

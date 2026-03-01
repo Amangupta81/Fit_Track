@@ -1,0 +1,125 @@
+.footer {
+    background-color: #000000;
+    box-shadow: 0 -1px 4px rgb(246, 246, 246);
+    font-family: sans-serif;
+    }
+
+    .footer-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 2rem;
+    }
+
+    .footer-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    }
+
+    .footer-brand {
+    margin-bottom: 1rem;
+    }
+
+    .brand-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    }
+
+    .brand-logo {
+    height: 32px;
+    margin-right: 0.5rem;
+    }
+
+    .brand-name {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #111;
+    }
+
+    .footer-links {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    }
+
+    .footer-section h3.footer-title {
+    text-transform: uppercase;
+    font-size: 0.875rem;
+    margin-bottom: 0.75rem;
+    color: #333;
+    }
+
+    .footer-section ul {
+    list-style: none;
+    padding: 0;
+    }
+
+    .footer-section ul li {
+    margin-bottom: 0.5rem;
+    }
+
+    .footer-section ul li a {
+    text-decoration: none;
+    color: #555;
+    }
+
+    .footer-section ul li a:hover {
+    text-decoration: underline;
+    }
+
+    .footer-divider {
+    margin: 2rem 0;
+    border: none;
+    border-top: 1px solid #ccc;
+    }
+
+    .footer-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    }
+
+    .footer-copy {
+    font-size: 0.875rem;
+    color: #777;
+    }
+
+    .footer-copy a {
+    color: inherit;
+    text-decoration: underline;
+    }
+
+    .footer-icons {
+    display: flex;
+    gap: 1rem;
+    font-size: 1.25rem;
+    margin-top: 1rem;
+    }
+
+    .footer-icons a {
+    color: #555;
+    transition: color 0.3s;
+    }
+
+    .footer-icons a:hover {
+    color: #000;
+    }
+
+    @media (max-width: 768px) {
+    .footer-top,
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .footer-icons {
+        margin-top: 0.5rem;
+    }
+}
